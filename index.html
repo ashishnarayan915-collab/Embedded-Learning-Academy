@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn Embedded C, microcontrollers, STM32, ESP32, RTOS, communication protocols and practical embedded systems.">
+  <title>Embedded Learning Academy | Learn. Build. Become an Engineer.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Embedded Learning Academy home">
+      <span class="brand-mark">ELA</span>
+      <span>Embedded <strong>Learning Academy</strong></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#paths" data-en="Learning paths" data-hi="सीखने के विषय">Learning paths</a>
+      <a href="#lessons" data-en="Lessons" data-hi="पाठ">Lessons</a>
+      <a href="#practice" data-en="Practice" data-hi="अभ्यास">Practice</a>
+      <a href="#about" data-en="About" data-hi="हमारे बारे में">About</a>
+    </nav>
+    <button class="language-btn" id="languageToggle" type="button">हिंदी</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-en="FROM FIRST PRINCIPLES TO REAL PROJECTS" data-hi="बुनियादी ज्ञान से वास्तविक प्रोजेक्ट तक">FROM FIRST PRINCIPLES TO REAL PROJECTS</p>
+        <h1 data-en="Build your future in <span>Embedded Systems.</span>" data-hi="अपना भविष्य <span>एम्बेडेड सिस्टम्स</span> में बनाएं।">Build your future in <span>Embedded Systems.</span></h1>
+        <p class="hero-text" data-en="Learn Embedded C, microcontrollers, communication protocols and RTOS with clear explanations, practical examples and hands-on challenges." data-hi="Embedded C, माइक्रोकंट्रोलर, कम्युनिकेशन प्रोटोकॉल और RTOS को आसान व्याख्या, उदाहरण और अभ्यास के साथ सीखें।">Learn Embedded C, microcontrollers, communication protocols and RTOS with clear explanations, practical examples and hands-on challenges.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#paths" data-en="Explore learning paths →" data-hi="सीखना शुरू करें →">Explore learning paths →</a>
+          <a class="btn secondary" href="#practice" data-en="Try a quick quiz" data-hi="क्विज़ आज़माएं">Try a quick quiz</a>
+        </div>
+        <div class="hero-note"><span class="pulse"></span><span data-en="Beginner-friendly • Practical • English + Hindi" data-hi="शुरुआती लोगों के लिए • प्रैक्टिकल • अंग्रेज़ी + हिंदी">Beginner-friendly • Practical • English + Hindi</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Embedded systems learning illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="chip">
+          <div class="chip-top">MICROCONTROLLER</div>
+          <div class="chip-core">MCU</div>
+          <div class="chip-bottom">GPIO · UART · SPI · I²C</div>
+        </div>
+        <span class="float-tag tag-c">C / C++</span>
+        <span class="float-tag tag-rtos">RTOS</span>
+        <span class="float-tag tag-iot">IoT</span>
+        <span class="circuit-line line-a"></span><span class="circuit-line line-b"></span>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Platform highlights">
+      <div><strong>01</strong><span data-en="Start with basics" data-hi="बुनियादी स्तर से शुरू करें">Start with basics</span></div>
+      <div><strong>02</strong><span data-en="Learn by building" data-hi="प्रोजेक्ट बनाकर सीखें">Learn by building</span></div>
+      <div><strong>03</strong><span data-en="Grow to advanced" data-hi="एडवांस स्तर तक बढ़ें">Grow to advanced</span></div>
+    </section>
+
+    <section class="section" id="paths">
+      <div class="section-heading">
+        <p class="eyebrow" data-en="CHOOSE YOUR JOURNEY" data-hi="अपना सीखने का रास्ता चुनें">CHOOSE YOUR JOURNEY</p>
+        <h2 data-en="Learning paths" data-hi="सीखने के विषय">Learning paths</h2>
+        <p data-en="Follow a structured path, or jump directly to the topic you need." data-hi="एक क्रमबद्ध रास्ता चुनें या सीधे अपने पसंदीदा विषय पर जाएं।">Follow a structured path, or jump directly to the topic you need.</p>
+      </div>
+      <div class="path-grid">
+        <article class="path-card">
+          <div class="card-icon orange">{" }"</div><span class="level" data-en="FOUNDATION" data-hi="शुरुआती स्तर">FOUNDATION</span>
+          <h3>Embedded C</h3><p data-en="C fundamentals, memory, pointers, bitwise operations and writing reliable firmware." data-hi="C की बुनियाद, मेमोरी, पॉइंटर, बिटवाइज़ ऑपरेशन और बेहतर फर्मवेयर लिखना।">C fundamentals, memory, pointers, bitwise operations and writing reliable firmware.</p>
+          <a href="#lessons" data-en="Explore topics ↗" data-hi="विषय देखें ↗">Explore topics ↗</a>
+        </article>
+        <article class="path-card">
+          <div class="card-icon blue">⌘</div><span class="level" data-en="HARDWARE" data-hi="हार्डवेयर">HARDWARE</span>
+          <h3>Microcontrollers</h3><p data-en="Understand ARM Cortex-M, STM32, ESP32, GPIO, timers, ADC, DMA and interrupts." data-hi="ARM Cortex-M, STM32, ESP32, GPIO, टाइमर, ADC, DMA और इंटरप्ट समझें।">Understand ARM Cortex-M, STM32, ESP32, GPIO, timers, ADC, DMA and interrupts.</p>
+          <a href="#lessons" data-en="Explore topics ↗" data-hi="विषय देखें ↗">Explore topics ↗</a>
+        </article>
+        <article class="path-card">
+          <div class="card-icon purple">↯</div><span class="level" data-en="REAL-TIME" data-hi="रियल-टाइम">REAL-TIME</span>
+          <h3>RTOS & FreeRTOS</h3><p data-en="Tasks, scheduling, queues, semaphores, mutexes and real-time design." data-hi="टास्क, शेड्यूलिंग, क्यू, सेमाफोर, म्यूटेक्स और रियल-टाइम डिज़ाइन।">Tasks, scheduling, queues, semaphores, mutexes and real-time design.</p>
+          <a href="#lessons" data-en="Explore topics ↗" data-hi="विषय देखें ↗">Explore topics ↗</a>
+        </article>
+        <article class="path-card">
+          <div class="card-icon green">⌁</div><span class="level" data-en="CONNECTIVITY" data-hi="कनेक्टिविटी">CONNECTIVITY</span>
+          <h3>Protocols & IoT</h3><p data-en="UART, SPI, I²C, CAN, Ethernet, TCP/IP, MQTT, BLE and connected devices." data-hi="UART, SPI, I²C, CAN, Ethernet, TCP/IP, MQTT, BLE और कनेक्टेड डिवाइस।">UART, SPI, I²C, CAN, Ethernet, TCP/IP, MQTT, BLE and connected devices.</p>
+          <a href="#lessons" data-en="Explore topics ↗" data-hi="विषय देखें ↗">Explore topics ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section lessons-section" id="lessons">
+      <div class="section-heading row-heading">
+        <div><p class="eyebrow" data-en="START LEARNING" data-hi="सीखना शुरू करें">START LEARNING</p><h2 data-en="Popular lessons" data-hi="लोकप्रिय पाठ">Popular lessons</h2></div>
+        <span class="coming-soon" data-en="More lessons added regularly" data-hi="नए पाठ नियमित रूप से जोड़े जाएंगे">More lessons added regularly</span>
+      </div>
+      <div class="lesson-list">
+        <a class="lesson" href="lessons/what-is-embedded.html"><span class="lesson-number">01</span><span><strong data-en="What is an Embedded System?" data-hi="एम्बेडेड सिस्टम क्या है?">What is an Embedded System?</strong><small data-en="Beginner · 8 min" data-hi="शुरुआती · 8 मिनट">Beginner · 8 min</small></span><b>↗</b></a>
+        <a class="lesson" href="lessons/embedded-c-basics.html"><span class="lesson-number">02</span><span><strong data-en="Embedded C: Your first program" data-hi="Embedded C: आपका पहला प्रोग्राम">Embedded C: Your first program</strong><small data-en="Beginner · 12 min" data-hi="शुरुआती · 12 मिनट">Beginner · 12 min</small></span><b>↗</b></a>
+        <a class="lesson" href="lessons/microcontroller-basics.html"><span class="lesson-number">03</span><span><strong data-en="Microcontroller vs Microprocessor" data-hi="माइक्रोकंट्रोलर बनाम माइक्रोप्रोसेसर">Microcontroller vs Microprocessor</strong><small data-en="Beginner · 10 min" data-hi="शुरुआती · 10 मिनट">Beginner · 10 min</small></span><b>↗</b></a>
+        <a class="lesson" href="lessons/uart-spi-i2c.html"><span class="lesson-number">04</span><span><strong data-en="UART vs SPI vs I²C" data-hi="UART बनाम SPI बनाम I²C">UART vs SPI vs I²C</strong><small data-en="Intermediate · 15 min" data-hi="मध्यम · 15 मिनट">Intermediate · 15 min</small></span><b>↗</b></a>
+      </div>
+    </section>
+
+    <section class="practice-section" id="practice">
+      <div class="practice-copy">
+        <p class="eyebrow" data-en="CHECK YOUR UNDERSTANDING" data-hi="अपनी समझ जांचें">CHECK YOUR UNDERSTANDING</p>
+        <h2 data-en="A little practice goes a long way." data-hi="थोड़ा अभ्यास, बड़ी प्रगति।">A little practice goes a long way.</h2>
+        <p data-en="Try this sample embedded systems question. More quizzes and coding exercises will be added in the next version." data-hi="एम्बेडेड सिस्टम्स का यह छोटा सवाल हल करें। अगले संस्करण में और क्विज़ व कोडिंग अभ्यास जोड़े जाएंगे।">Try this sample embedded systems question. More quizzes and coding exercises will be added in the next version.</p>
+      </div>
+      <div class="quiz-card">
+        <span class="quiz-label" data-en="QUICK QUIZ · QUESTION 1" data-hi="क्विक क्विज़ · सवाल 1">QUICK QUIZ · QUESTION 1</span>
+        <h3 data-en="Which memory usually stores the program in a microcontroller?" data-hi="माइक्रोकंट्रोलर में प्रोग्राम आमतौर पर किस मेमोरी में स्टोर होता है?">Which memory usually stores the program in a microcontroller?</h3>
+        <div class="answers">
+          <button class="answer" data-answer="wrong">A. RAM</button>
+          <button class="answer" data-answer="correct">B. Flash</button>
+          <button class="answer" data-answer="wrong">C. Register</button>
+        </div>
+        <p class="quiz-feedback" id="quizFeedback" aria-live="polite" data-en="Choose an answer to see the explanation." data-hi="व्याख्या देखने के लिए एक उत्तर चुनें।">Choose an answer to see the explanation.</p>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div><p class="eyebrow" data-en="OUR MISSION" data-hi="हमारा उद्देश्य">OUR MISSION</p><h2 data-en="Make embedded learning clear, practical and accessible." data-hi="एम्बेडेड सीखने को आसान, प्रैक्टिकल और सभी के लिए सुलभ बनाना।">Make embedded learning clear, practical and accessible.</h2></div>
+      <p data-en="Embedded Learning Academy is being built for curious beginners, students and working engineers. Our goal is to explain not only what to do, but why it works—using examples that connect software with real hardware." data-hi="Embedded Learning Academy जिज्ञासु शुरुआती विद्यार्थियों और काम कर रहे इंजीनियरों के लिए बनाया जा रहा है। हमारा लक्ष्य केवल यह बताना नहीं कि क्या करना है, बल्कि यह भी समझाना है कि वह कैसे काम करता है—सॉफ्टवेयर और वास्तविक हार्डवेयर के उदाहरणों के साथ।">Embedded Learning Academy is being built for curious beginners, students and working engineers. Our goal is to explain not only what to do, but why it works—using examples that connect software with real hardware.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">ELA</span><span>Embedded <strong>Learning Academy</strong></span></a>
+    <p data-en="Learn. Build. Become an Engineer." data-hi="सीखें। बनाएं। इंजीनियर बनें।">Learn. Build. Become an Engineer.</p>
+    <small>© <span id="year"></span> Embedded Learning Academy. <span data-en="Made for learners." data-hi="सीखने वालों के लिए बनाया गया।">Made for learners.</span></small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
